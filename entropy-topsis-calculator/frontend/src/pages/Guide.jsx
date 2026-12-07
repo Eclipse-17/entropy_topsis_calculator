@@ -64,17 +64,13 @@ export default function Guide() {
           <details className={DETAILS}>
             <summary className={SUMMARY}>2. Inspeksi Bobot Objektif di Halaman Entropy</summary>
             <p className={BODY}>
-              <MathText>
-                Tinjau matriks proporsi ($P_{ij}$), matriks logaritma, nilai entropi ($E_j$), derajat dispersi ($D_j$), dan bobot akhir ($W_j$) yang jumlah totalnya selalu sama dengan 1.0000.
-              </MathText>
+              <MathText>{'Tinjau matriks proporsi ($P_{ij}$), matriks logaritma, nilai entropi ($E_j$), derajat dispersi ($D_j$), dan bobot akhir ($W_j$) yang jumlah totalnya selalu sama dengan 1.0000.'}</MathText>
             </p>
           </details>
           <details className={DETAILS}>
             <summary className={SUMMARY}>3. Evaluasi Jarak Ideal di Halaman TOPSIS &amp; Results</summary>
             <p className={BODY}>
-              <MathText>
-                Bobot $W_j$ otomatis diteruskan ke matriks terbobot TOPSIS ($Y_{ij}$) untuk mencari solusi ideal $A^+/A^-$, jarak Euclidean $D^+/D^-$, hingga menghasilkan peringkat akhir di halaman Results.
-              </MathText>
+              <MathText>{'Bobot $W_j$ otomatis diteruskan ke matriks terbobot TOPSIS ($Y_{ij}$) untuk mencari solusi ideal $A^+/A^-$, jarak Euclidean $D^+/D^-$, hingga menghasilkan peringkat akhir di halaman Results.'}</MathText>
             </p>
           </details>
           <details className={DETAILS}>
